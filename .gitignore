@@ -1,0 +1,23 @@
+# Virtual environment
+.venv/
+__pycache__/
+*.pyc
+
+# Data
+data/interim/
+data/processed/
+data/raw/
+data/samples/
+tmp_*.wav
+
+# Models
+models/
+*.pt
+*.joblib
+*.json
+
+# Streamlit
+.streamlit/
+
+# Jupyter
+.ipynb_checkpoints/
